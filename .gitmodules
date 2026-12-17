@@ -13,3 +13,6 @@
 [submodule "packages/quanttide-pi-toolkit"]
 	path = packages/quanttide-pi-toolkit
 	url = https://github.com/quanttide/quanttide-pi-toolkit.git
+[submodule "apps/qtcloud-pi"]
+	path = apps/qtcloud-pi
+	url = https://github.com/quanttide/qtcloud-pi.git
